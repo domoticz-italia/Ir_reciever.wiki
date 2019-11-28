@@ -27,5 +27,23 @@ Torniamo in console e diamo uno dei comandi in precedenza salvati, in questo mod
 
 Settaggio in Home Assistant
 
+Semplicemente andate in strumenti sviluppatori ed entrate in mqtt
+Poi seguite l'immagine
+
+https://m.imgur.com/gallery/qcUTjem
+
+Questo invece é lo switch da creare:
+
+Switch:
+  - platform: mqtt
+    name: "TV"
+    command_topic: "cmnd/ir2/IRsend"
+    payload_on: '{"Protocol":"samsung","Bits":32,"Data":"0xe0e09966"}'
+    payload_off: '{"Protocol":"samsung","Bits":32,"Data":"0xe0e019e6"}' 
+
+Edited by jordantheripper
+
+N.B. Non é tutta farina del mio sacco. Mi sono limitato a prendere vari pezzi di guide, unirli e tradurli in italiano. 
+
 
 
