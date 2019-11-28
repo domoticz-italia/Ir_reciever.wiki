@@ -13,6 +13,7 @@ settate con i vostri dati la parte mqtt e nel campo Topic  scrivete "ir2" (senza
 salvate e riavviate. 
 Cliccate su "console" e prendete un telecomando di un qualsiasi elettrodomestico, radio, tv, che volete domotizzare.
 premete uno dei pulsanti verso il ricevitore ir e se tutto funziona a dovere, vedrete il led rosso del ricevitore lampaggiare ed in console apparire la stringa simile a questa: 
+java
 {"IrReceived":{"Protocol":"<value>","Bits":<value>,"Data":<value>}} 
 che, nel caso del mio vacuum ilife è così:
 "IrReceived":{"Protocol":"NEC","Bits":32,"Data":"0x02AA22DD"}}. 
