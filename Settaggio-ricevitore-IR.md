@@ -2,7 +2,10 @@ Welcome to the Ir_reciever wiki!
 
 
 Per prima cosa prendiamo un wemos e flashamo l'ultima release di Tasmota.(ci sono mille guide a riguardo).
-Prendiamo poi un ricevitore Ir ad esempio ir receiver 1838, come quelli che uso io
+Prendiamo poi un ricevitore Ir ad esempio ir receiver 1838, come quelli che uso io:
+
+https://s.click.aliexpress.com/e/0g4V5fuH9
+
 Colleghiamo il ricevitore in questa maniera: vcc al 3,3v, gnd con gnd ed il pin out al pin d4 del nostro wemos.
 Dopo essere entrati all'interno della web gui tasmota, entriamo in Configuration e settiamo il gpio d4 con Irrecv (51) e salviamo.
 settate con i vostri dati la parte mqtt e nel campo Topic  scrivete "ir2" (senza virgolette.
