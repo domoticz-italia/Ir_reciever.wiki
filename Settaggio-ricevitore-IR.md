@@ -1,8 +1,9 @@
 Welcome to the Ir_reciever wiki!
 
-
+```java
 Per prima cosa prendiamo un wemos e flashamo l'ultima release di Tasmota.(ci sono mille guide a riguardo).
 Prendiamo poi un ricevitore Ir ad esempio ir receiver 1838, come quelli che uso io:
+```
 
 https://s.click.aliexpress.com/e/0g4V5fuH9
 
