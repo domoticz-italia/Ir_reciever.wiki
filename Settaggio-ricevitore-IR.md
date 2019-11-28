@@ -21,5 +21,11 @@ Prendiamo il nostro diodo ir 940 nm
 https://s.click.aliexpress.com/e/MkYYBJyfp
 
 e lo colleghiamo al D0 del nostro wemos. Entriamo nella web gui tasmota e stavolta settiamo al D0 "IRsend (8)".
+Torniamo in console e diamo questo comando "SetOption29 0", necessario per far inviare a tasmota i codici in formato hex ovvero come li abbiamo ricevuti. 
 Ora siamo pronti all'invio del codice ir precedentemente salvato. 
+Torniamo in console e diamo uno dei comandi in precedenza salvati, in questo modo: "IRsend {"Protocol":"NEC","Bits":32,"Data":"0x02AA22DD"}" e se tutto è andato come dovrebbe, il codice verrà trasmesso e ricevuto dall'elettrodomestico unitamente alla scritta in console "MQT: stat/ir2/RESULT = {"IRSend":"Done"}, che sta appunto a significare che il comando é stato correttamente inviato. 
+
+Settaggio in Home Assistant
+
+
 
