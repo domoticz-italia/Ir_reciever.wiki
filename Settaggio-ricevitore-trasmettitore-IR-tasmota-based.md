@@ -25,7 +25,15 @@ https://s.click.aliexpress.com/e/MkYYBJyfp
 e lo colleghiamo al D0 del nostro wemos. Entriamo nella web gui tasmota e stavolta settiamo al D0 "IRsend (8)".
 Torniamo in console e diamo questo comando "SetOption29 0", necessario per far inviare a tasmota i codici in formato hex ovvero come li abbiamo ricevuti. 
 Ora siamo pronti all'invio del codice ir precedentemente salvato. 
-Torniamo in console e diamo uno dei comandi in precedenza salvati, in questo modo: IRsend {"Protocol":"NEC","Bits":32,"Data":0x01FE48B7} e se tutto è andato come dovrebbe, il codice verrà trasmesso e ricevuto dall'elettrodomestico unitamente alla scritta in console "MQT: stat/ir2/RESULT = {"IRSend":"Done"}, che sta appunto a significare che il comando é stato correttamente inviato. 
+Torniamo in console e diamo uno dei comandi in precedenza salvati, in questo modo:
+```java
+IRsend {"Protocol":"NEC","Bits":32,"Data":0x01FE48B7}
+```
+e se tutto è andato come dovrebbe, il codice verrà trasmesso e ricevuto dall'elettrodomestico unitamente alla scritta in console 
+```java
+"MQT: stat/ir2/RESULT = {"IRSend":"Done"}
+```
+che sta appunto a significare che il comando é stato correttamente inviato. 
 
 Settaggio in Home Assistant
 
@@ -35,14 +43,14 @@ Poi seguite l'immagine
 https://m.imgur.com/gallery/qcUTjem
 
 Questo invece é lo switch da creare:
-
+```java
 Switch:
   - platform: mqtt
     name: "TV"
     command_topic: "cmnd/ir2/IRsend"
     payload_on: '{"Protocol":"samsung","Bits":32,"Data":"0xe0e09966"}'
     payload_off: '{"Protocol":"samsung","Bits":32,"Data":"0xe0e019e6"}' 
-
+```
 Edited by jordantheripper
 
 N.B. Non é tutta farina del mio sacco. Mi sono limitato a prendere vari pezzi di guide, unirli e tradurli in italiano. 
