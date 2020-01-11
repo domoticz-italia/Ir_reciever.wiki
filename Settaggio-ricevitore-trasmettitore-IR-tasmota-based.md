@@ -40,13 +40,12 @@ e se tutto è andato come dovrebbe, il codice verrà trasmesso e ricevuto dall'e
 che sta appunto a significare che il comando é stato correttamente inviato. 
 
 ### Settaggio in Home Assistant
-
-Semplicemente andate in strumenti sviluppatori ed entrate in mqtt
-Poi seguite l'immagine
-
-https://m.imgur.com/gallery/qcUTjem
-
-Questo invece é lo switch da creare:
+Passiamo ora alla parte Home Assistant.
+### Pubblicare un pacchetto (publish a packet)
+Andatenel menù ``` strumenti ``` per poi entrare nel sotto menù ``` mqtt ```. A questo punto, proviamo ad inviare al nostro wemos, una delle nostre stringhe ir. Nel mio caso invierò quella che accenderà il mio termoconvettore:
+nel riquadro ``` argomento (topic) ``` scriviamo ``` cmnd/ir2/IRsend ``` mentre nel riquadro ``` payload modello consentito (template allowed) ``` scriveremo ```{"Protocol":"NEC","Bits":32,"Data":0x01FE48B7} ``` 
+Se tutto è andato come dovrebbe....per magia si accenderà il nostro elettrodomestico.
+Per quanto riguarda la creazione dello ``` switch ``` invece, questa è la parte da editare nel file configurator.yaml:
 ```java
 Switch:
   - platform: mqtt
@@ -55,7 +54,7 @@ Switch:
     payload_on: '{"Protocol":"samsung","Bits":32,"Data":"0xe0e09966"}'
     payload_off: '{"Protocol":"samsung","Bits":32,"Data":"0xe0e019e6"}' 
 ```
-Edited by jordantheripper
+### Edited by jordantheripper
 
 N.B. Non é tutta farina del mio sacco. Mi sono limitato a prendere vari pezzi di guide, unirli e tradurli in italiano. 
 
