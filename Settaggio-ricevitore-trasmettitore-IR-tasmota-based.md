@@ -1,9 +1,8 @@
-Welcome to the Ir reciever/transmitter wiki!
+### Welcome to the Ir reciever/transmitter wiki!
 
-```java
+Salve gente. 
 Per prima cosa prendiamo un wemos e flashamo l'ultima release di Tasmota.(ci sono mille guide a riguardo).
 Prendiamo poi un ricevitore Ir ad esempio ir receiver 1838, come quelli che uso io:
-```
 
 https://s.click.aliexpress.com/e/0g4V5fuH9
 
@@ -28,7 +27,8 @@ https://s.click.aliexpress.com/e/MkYYBJyfp
 
 e lo colleghiamo al ``` D0 ``` del nostro wemos. Entriamo nella web gui tasmota e stavolta settiamo al ``` D0 GPIO16 ``` con ``` IRsend (8) ``` e salviamo.
 Torniamo in console e diamo questo comando ``` SetOption29 0 ```, necessario per far inviare a tasmota i codici in formato hex ovvero come li abbiamo ricevuti. 
-Ora siamo pronti all'invio del codice ir precedentemente salvato. 
+Ora siamo pronti all'invio del codice ir precedentemente salvato.
+### Flusso dei comandi 
 Torniamo in console e diamo uno dei comandi in precedenza salvati, in questo modo:
 ```java
 IRsend {"Protocol":"NEC","Bits":32,"Data":0x01FE48B7}
@@ -39,7 +39,7 @@ e se tutto è andato come dovrebbe, il codice verrà trasmesso e ricevuto dall'e
 ```
 che sta appunto a significare che il comando é stato correttamente inviato. 
 
-Settaggio in Home Assistant
+### Settaggio in Home Assistant
 
 Semplicemente andate in strumenti sviluppatori ed entrate in mqtt
 Poi seguite l'immagine
