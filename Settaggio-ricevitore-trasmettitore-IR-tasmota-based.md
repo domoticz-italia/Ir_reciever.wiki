@@ -1,4 +1,4 @@
-Welcome to the Ir_reciever wiki!
+Welcome to the Ir reciever/transmitter wiki!
 
 ```java
 Per prima cosa prendiamo un wemos e flashamo l'ultima release di Tasmota.(ci sono mille guide a riguardo).
