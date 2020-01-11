@@ -8,8 +8,8 @@ Prendiamo poi un ricevitore Ir ad esempio ir receiver 1838, come quelli che uso 
 https://s.click.aliexpress.com/e/0g4V5fuH9
 
 Colleghiamo il ricevitore in questa maniera: vcc al 3,3v, gnd con gnd ed il pin out al pin d4 del nostro wemos.
-Dopo essere entrati all'interno della web gui tasmota, entriamo in Configuration e settiamo il gpio d4 con Irrecv (51) e salviamo.
-settate con i vostri dati la parte mqtt e nel campo Topic  scrivete ```java ir2 ``` o il nome che più vi aggrada. 
+Dopo essere entrati all'interno della web gui tasmota, entriamo in Configuration e settiamo il ``` D4 GPIO2 ``` con ``` Irrecv (51) ``` e salviamo.
+settate con i vostri dati la parte mqtt e nel campo Topic  scrivete ``` ir2 ``` o il nome che più vi aggrada. 
 salvate e riavviate. 
 Cliccate su "console" e prendete un telecomando di un qualsiasi elettrodomestico, radio, tv, che volete domotizzare.
 premete uno dei pulsanti verso il ricevitore ir e se tutto funziona a dovere, vedrete il led rosso del ricevitore lampaggiare ed in console apparire la stringa simile a questa: 
@@ -26,8 +26,8 @@ Prendiamo il nostro diodo ir 940 nm
 
 https://s.click.aliexpress.com/e/MkYYBJyfp
 
-e lo colleghiamo al ```java D0 ``` del nostro wemos. Entriamo nella web gui tasmota e stavolta settiamo al ```java D0 GPIO16 "IRsend (8)" ```
-Torniamo in console e diamo questo comando "SetOption29 0", necessario per far inviare a tasmota i codici in formato hex ovvero come li abbiamo ricevuti. 
+e lo colleghiamo al ``` D0 ``` del nostro wemos. Entriamo nella web gui tasmota e stavolta settiamo al ``` D0 GPIO16 ``` con ``` IRsend (8) ``` e salviamo.
+Torniamo in console e diamo questo comando ``` SetOption29 0 ```, necessario per far inviare a tasmota i codici in formato hex ovvero come li abbiamo ricevuti. 
 Ora siamo pronti all'invio del codice ir precedentemente salvato. 
 Torniamo in console e diamo uno dei comandi in precedenza salvati, in questo modo:
 ```java
