@@ -42,10 +42,10 @@ che sta appunto a significare che il comando é stato correttamente inviato.
 ### Settaggio in Home Assistant
 Passiamo ora alla parte Home Assistant.
 ### Pubblicare un pacchetto (publish a packet)
-Andatenel menù ``` strumenti ``` per poi entrare nel sotto menù ``` mqtt ```. A questo punto, proviamo ad inviare al nostro wemos, una delle nostre stringhe ir. Nel mio caso invierò quella che accenderà il mio termoconvettore:
+Entrate nel menù ``` strumenti per gli sviluppatori ``` e cliccate su ``` mqtt ```. A questo punto, proviamo ad inviare al nostro wemos, una delle stringhe ir salvate in precedenza. Nel mio caso invierò quella che accenderà il mio termoconvettore:
 nel riquadro ``` argomento (topic) ``` scriviamo ``` cmnd/ir2/IRsend ``` mentre nel riquadro ``` payload modello consentito (template allowed) ``` scriveremo ```{"Protocol":"NEC","Bits":32,"Data":0x01FE48B7} ``` 
 Se tutto è andato come dovrebbe....per magia si accenderà il nostro elettrodomestico.
-Per quanto riguarda la creazione dello ``` switch ``` invece, questa è la parte da editare nel file configurator.yaml:
+Per quanto riguarda la creazione dello ``` switch ``` invece, questa è la parte da aggiungere nel file configurator.yaml:
 ```java
 Switch:
   - platform: mqtt
